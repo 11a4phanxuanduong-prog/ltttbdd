@@ -1,0 +1,9 @@
+.venv/
+.dart_tool/
+build/
+.claude/
+.idea/
+*.iml
+.flutter-plugins*
+.packages
+doc/
